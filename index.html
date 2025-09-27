@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL Mandelbrot Set Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loading">Loading Mandelbrot Explorer...</div>
+
+    <canvas id="canvas"></canvas>
+
+    <div id="info">
+      <div id="stats">
+        <div>
+          Zoom: <span id="zoomLevel">0</span> | Iter:
+          <span id="maxIterations">100</span> | Scale:
+          <span id="scale">4.00</span> | Super-Res:
+          <span id="superResFactor">4</span>
+        </div>
+        <div>
+          <select id="gradientSelector"></select>
+          Render: <span id="renderTime">0</span>ms
+        </div>
+        <div class="controls-row">
+          <label for="superResSlider" class="super-res-label">Super-Res:</label>
+          <input type="range" id="superResSlider" min="1" max="16" value="4" />
+          <span id="superResValue">4</span>
+        </div>
+      </div>
+    </div>
+
+    <script type="module">
+      import { MandelbrotApp } from "./dist/app.js";
+
+      const app = new MandelbrotApp();
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => app.initialize());
+      } else {
+        app.initialize();
+      }
+    </script>
+  </body>
+</html>

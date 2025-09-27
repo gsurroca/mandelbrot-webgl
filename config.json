@@ -1,0 +1,131 @@
+{
+  "originalMaxIt": 200,
+  "maxItScaleFactor": 500,
+  "maxItSafetyMargin": 2,
+  "maxItCap": 10000,
+  "enableSSAA": true,
+  "precisionMode": "ultimate",
+  "colorGradients": [
+    {
+      "name": "Electric Triadic",
+      "stops": [
+        { "position": 0.0, "color": "#00D4FF" },
+        { "position": 0.08, "color": "#FF00E5" },
+        { "position": 0.16, "color": "#FFE500" },
+        { "position": 0.24, "color": "#00D4FF" },
+        { "position": 0.32, "color": "#FF00E5" },
+        { "position": 0.4, "color": "#FFE500" },
+        { "position": 0.48, "color": "#00D4FF" },
+        { "position": 0.56, "color": "#FF00E5" },
+        { "position": 0.64, "color": "#FFE500" },
+        { "position": 0.72, "color": "#00D4FF" },
+        { "position": 0.8, "color": "#FF00E5" },
+        { "position": 0.88, "color": "#FFE500" },
+        { "position": 1.0, "color": "#00D4FF" }
+      ]
+    },
+    {
+      "name": "Sunset Complementary",
+      "stops": [
+        { "position": 0.0, "color": "#FF4500" },
+        { "position": 0.05, "color": "#FF8C00" },
+        { "position": 0.1, "color": "#FFD700" },
+        { "position": 0.15, "color": "#4169E1" },
+        { "position": 0.2, "color": "#8A2BE2" },
+        { "position": 0.25, "color": "#FF4500" },
+        { "position": 0.3, "color": "#FF8C00" },
+        { "position": 0.35, "color": "#FFD700" },
+        { "position": 0.4, "color": "#4169E1" },
+        { "position": 0.45, "color": "#8A2BE2" },
+        { "position": 0.5, "color": "#FF4500" },
+        { "position": 0.55, "color": "#FF8C00" },
+        { "position": 0.6, "color": "#FFD700" },
+        { "position": 0.65, "color": "#4169E1" },
+        { "position": 0.7, "color": "#8A2BE2" },
+        { "position": 0.75, "color": "#FF4500" },
+        { "position": 0.8, "color": "#FF8C00" },
+        { "position": 0.85, "color": "#FFD700" },
+        { "position": 0.9, "color": "#4169E1" },
+        { "position": 0.95, "color": "#8A2BE2" },
+        { "position": 1.0, "color": "#FF4500" }
+      ]
+    },
+    {
+      "name": "Neon Triadic",
+      "stops": [
+        { "position": 0.0, "color": "#FF3366" },
+        { "position": 0.08, "color": "#00CED1" },
+        { "position": 0.16, "color": "#9D00FF" },
+        { "position": 0.24, "color": "#FF3366" },
+        { "position": 0.32, "color": "#00CED1" },
+        { "position": 0.4, "color": "#9D00FF" },
+        { "position": 0.48, "color": "#FF3366" },
+        { "position": 0.56, "color": "#00CED1" },
+        { "position": 0.64, "color": "#9D00FF" },
+        { "position": 0.72, "color": "#FF3366" },
+        { "position": 0.8, "color": "#00CED1" },
+        { "position": 0.88, "color": "#9D00FF" },
+        { "position": 1.0, "color": "#FF3366" }
+      ]
+    },
+    {
+      "name": "Fire and Ice Complementary",
+      "stops": [
+        { "position": 0.0, "color": "#FF1744" },
+        { "position": 0.05, "color": "#FF6B00" },
+        { "position": 0.1, "color": "#FFAB00" },
+        { "position": 0.15, "color": "#00B8D4" },
+        { "position": 0.2, "color": "#0091EA" },
+        { "position": 0.25, "color": "#FF1744" },
+        { "position": 0.3, "color": "#FF6B00" },
+        { "position": 0.35, "color": "#FFAB00" },
+        { "position": 0.4, "color": "#00B8D4" },
+        { "position": 0.45, "color": "#0091EA" },
+        { "position": 0.5, "color": "#FF1744" },
+        { "position": 0.55, "color": "#FF6B00" },
+        { "position": 0.6, "color": "#FFAB00" },
+        { "position": 0.65, "color": "#00B8D4" },
+        { "position": 0.7, "color": "#0091EA" },
+        { "position": 0.75, "color": "#FF1744" },
+        { "position": 0.8, "color": "#FF6B00" },
+        { "position": 0.85, "color": "#FFAB00" },
+        { "position": 0.9, "color": "#00B8D4" },
+        { "position": 0.95, "color": "#0091EA" },
+        { "position": 1.0, "color": "#FF1744" }
+      ]
+    },
+    {
+      "name": "Vivid Split-Complementary",
+      "stops": [
+        { "position": 0.0, "color": "#7C4DFF" },
+        { "position": 0.05, "color": "#00E676" },
+        { "position": 0.1, "color": "#76FF03" },
+        { "position": 0.15, "color": "#FFC400" },
+        { "position": 0.2, "color": "#FF6F00" },
+        { "position": 0.25, "color": "#7C4DFF" },
+        { "position": 0.3, "color": "#00E676" },
+        { "position": 0.35, "color": "#76FF03" },
+        { "position": 0.4, "color": "#FFC400" },
+        { "position": 0.45, "color": "#FF6F00" },
+        { "position": 0.5, "color": "#7C4DFF" },
+        { "position": 0.55, "color": "#00E676" },
+        { "position": 0.6, "color": "#76FF03" },
+        { "position": 0.65, "color": "#FFC400" },
+        { "position": 0.7, "color": "#FF6F00" },
+        { "position": 0.75, "color": "#7C4DFF" },
+        { "position": 0.8, "color": "#00E676" },
+        { "position": 0.85, "color": "#76FF03" },
+        { "position": 0.9, "color": "#FFC400" },
+        { "position": 0.95, "color": "#FF6F00" },
+        { "position": 1.0, "color": "#7C4DFF" }
+      ]
+    }
+  ],
+  "initialView": {
+    "centerX": -0.5,
+    "centerY": 0.0,
+    "scale": 4.0
+  },
+  "superResFactor": 4,
+  "maxSuperResFactor": 32
+}
